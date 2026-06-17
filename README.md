@@ -1,6 +1,6 @@
 # unklv
 
-Recover video from firewire DV recorders such as the HVR-DR60 and DSR-DU1 that write DV essence inside a non-standard MXF wrapper players cannot read.
+Recover video from firewire DV recorders such as the DSR-DU1 that write DV essence inside a non-standard MXF wrapper players cannot read.
 
 ## The problem
 
